@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
+import 'package:v_platform/v_platform.dart';
 
 import '../core/callbacks.dart';
 import '../core/models.dart';
-import '../utils/platform_image_builder.dart';
 import 'shared/double_tap_zoom.dart';
 import 'shared/swipe_to_dismiss.dart';
 import 'shared/viewer_app_bar.dart';

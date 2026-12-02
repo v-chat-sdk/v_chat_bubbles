@@ -8,7 +8,7 @@ environment:
   flutter: '>=3.50.0'
 
 dependencies:
-  material_ui: ^1.11.0
+  material_ui: ^1.12.0
   flutter:
     sdk: flutter
   flutter_localizations:
@@ -18,7 +18,6 @@ dependencies:
   v_chat_bubbles:
     path: ../
 
-  cupertino_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

@@ -1,16 +1,17 @@
-# exmaple
+# V Chat Bubbles showcase
 
-A new Flutter project.
+Choose a Telegram, WhatsApp, Messenger, or iMessage theme. Preview a direct or group chat, or open **Modern Features** to explore reactions, meeting and location messages, and other interactions. The style selector also lets you switch the theme and compare English and Arabic layouts.
 
-## Getting Started
+## Run the example
 
-This project is a starting point for a Flutter application.
+Use Flutter 3.50.0 or later with Dart 3.14.x or a newer Dart 3 release. The example uses the local package and resolves its shared dependencies from pub.dev.
 
-A few resources to get you started if this is your first Flutter project:
+From `v_chat_bubbles`:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```sh
+cd example
+flutter pub get
+flutter run -d chrome
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The app uses bundled artwork and sample message data. Some message previews use remote media and require internet access.

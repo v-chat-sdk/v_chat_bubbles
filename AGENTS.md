@@ -39,8 +39,7 @@ Tests use `flutter_test`, with `group`, `test`, and `testWidgets`. Name files `*
 
 History uses `vX.Y.Z: Summary` for releases and short, behavior-focused subjects for other changes; Conventional Commit prefixes are not required. Keep commits scoped. Pull requests should explain the change, link relevant issues, list validation commands, and call out compatibility concerns. Include screenshots or recordings for UI changes, and update the example, README, or changelog when public behavior changes.
 
-## Local package migration dependencies
+## Package release dependencies
 
-The development overrides in `pubspec_overrides.yaml`, `example/pubspec_overrides.yaml` point to migrated sibling packages in the organized workspace. Keep the relative layout when developing this migration. Hosted releases may still expose legacy Material theme types. Before distributing a checkout independently, release compatible dependency versions and update its hosted constraints; do not publish local paths or force incompatible overrides.
-
-The example’s `l10n.yaml` documents a narrow Flutter 3.50 generator exception: SDK-generated delegates still import legacy design libraries. Regenerate them with `flutter gen-l10n`; do not hand-edit generated localization code or extend this exception to maintained source.
+Use hosted dependencies for published packages. The example may depend on its
+own package through a relative path. Keep developer overrides local.

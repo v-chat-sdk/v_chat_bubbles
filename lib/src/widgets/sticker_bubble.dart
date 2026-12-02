@@ -3,7 +3,6 @@ import 'package:v_platform/v_platform.dart';
 
 import '../core/constants.dart';
 import '../core/models.dart';
-import '../utils/platform_image_builder.dart';
 import 'base_bubble.dart';
 import 'bubble_scope.dart';
 import 'bubble_wrapper.dart';

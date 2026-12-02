@@ -4,7 +4,6 @@ import 'package:v_platform/v_platform.dart';
 import '../core/enums.dart';
 import '../core/models.dart';
 import '../core/modern_message_models.dart';
-import '../utils/platform_image_builder.dart';
 import '../utils/shimmer_helper.dart';
 import '../viewers/media_viewer_route.dart';
 import 'base_bubble.dart';

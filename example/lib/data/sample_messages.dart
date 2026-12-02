@@ -5,21 +5,24 @@ import '../models/demo_message.dart';
 
 class SampleMessages {
   SampleMessages._();
+  static const _avatarBaseUrl =
+      'https://api.dicebear.com/9.x/shapes/png?size=144&seed=';
+
   // Avatars for group chat
   static final _aliceAvatar = VPlatformFile.fromUrl(
-    networkUrl: 'https://i.pravatar.cc/150?img=1',
+    networkUrl: '${_avatarBaseUrl}alice',
   );
   static final _bobAvatar = VPlatformFile.fromUrl(
-    networkUrl: 'https://i.pravatar.cc/150?img=3',
+    networkUrl: '${_avatarBaseUrl}bob',
   );
   static final _charlieAvatar = VPlatformFile.fromUrl(
-    networkUrl: 'https://i.pravatar.cc/150?img=5',
+    networkUrl: '${_avatarBaseUrl}charlie',
   );
   static final _dianaAvatar = VPlatformFile.fromUrl(
-    networkUrl: 'https://i.pravatar.cc/150?img=9',
+    networkUrl: '${_avatarBaseUrl}diana',
   );
   static final _eveAvatar = VPlatformFile.fromUrl(
-    networkUrl: 'https://i.pravatar.cc/150?img=16',
+    networkUrl: '${_avatarBaseUrl}eve',
   );
   // Colors for senders
   static const _aliceColor = Color(0xFF4CAF50);
@@ -413,7 +416,7 @@ Check out https://flutter.dev for more info.''',
           name: 'John Smith',
           phoneNumber: '+1-555-987-6543',
           avatar: VPlatformFile.fromUrl(
-            networkUrl: 'https://i.pravatar.cc/150?img=8',
+            networkUrl: '${_avatarBaseUrl}john-smith',
           ),
         ),
         time: '10:22',
@@ -449,7 +452,8 @@ Check out https://flutter.dev for more info.''',
           title: 'Flutter Documentation',
           description: 'Build beautiful native apps in record time.',
           image: VPlatformFile.fromUrl(
-            networkUrl: 'https://storage.googleapis.com/cms-storage-bucket/70760bf1e88b184bb1bc.png',
+            networkUrl:
+                'https://avatars.githubusercontent.com/u/14101776?v=4&s=192',
           ),
         ),
         time: '10:25',
@@ -955,7 +959,7 @@ Let me know if you want to test it out!''',
           name: 'Flutter Team',
           phoneNumber: '+1-555-FLUTTER',
           avatar: VPlatformFile.fromUrl(
-            networkUrl: 'https://i.pravatar.cc/150?img=10',
+            networkUrl: '${_avatarBaseUrl}flutter-team',
           ),
         ),
         time: '10:42',

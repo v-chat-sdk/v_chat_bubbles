@@ -5,7 +5,6 @@ import '../core/constants.dart';
 import '../core/enums.dart';
 import '../core/models.dart';
 import '../utils/format_utils.dart';
-import '../utils/platform_image_builder.dart';
 import '../utils/shimmer_helper.dart';
 import '../viewers/media_viewer_route.dart';
 import 'base_bubble.dart';

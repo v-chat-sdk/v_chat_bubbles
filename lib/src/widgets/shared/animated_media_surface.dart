@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:v_platform/v_platform.dart';
 
-import '../../utils/platform_image_builder.dart';
 import '../bubble_scope.dart';
 
 /// Playback surface shared by GIF messages and animated stickers.

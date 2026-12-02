@@ -1,9 +1,14 @@
-## Unreleased — Flutter 3.50 migration
+## 4.0.0 - 2026-12-02
 
-- Require Flutter 3.50 and Dart 3.14 or newer compatible versions.
-- Migrate maintained Material/Cupertino imports to `material_ui`/`cupertino_ui` where used and apply the official Dart fixes.
-- UI-facing theme and widget types now belong to the new design packages. Consumers must migrate together; legacy SDK `ThemeData`/`TextTheme` are distinct types. Treat this as a breaking release before publishing; no release is performed by this migration.
-- Development examples may use `pubspec_overrides.yaml` for migrated sibling packages. Release compatible dependency versions and update hosted constraints before independent distribution.
+- Require `v_platform ^4.0.0` from pub.dev.
+- Require `v_chat_voice_player ^6.0.0` from pub.dev.
+
+- Require Flutter 3.50.0 and Dart 3.14.0 or newer compatible releases.
+- Use `material_ui` 1.12.0 and `cupertino_ui` 1.1.7 for the bubble widgets and menus.
+- Use the shared image renderer from `v_platform`. Existing `VPlatformImageBuilder.build` calls and render config imports remain supported.
+- Use the same Material libraries in the showcase and remove its unused direct Cupertino dependency. Bubble themes and custom widget integrations use the split Flutter design types.
+- Resolve the shared voice player and image helpers from pub.dev.
+- Use browser-compatible images for the showcase's group avatars, contact cards, and Flutter documentation link preview.
 
 ## 3.0.2 - 2026-11-04
 

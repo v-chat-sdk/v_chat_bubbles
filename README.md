@@ -1,6 +1,6 @@
 # v_chat_bubbles
 
-A comprehensive Flutter package for building chat interfaces with multiple messaging platform styles (Telegram, WhatsApp, Messenger, iMessage). Provides highly customizable bubble widgets, theming, callbacks, text formatting, and an extensible architecture for custom message types.
+Build chat messages in Telegram, WhatsApp, Messenger, or iMessage styles. The package provides message bubbles, configurable themes, interactions such as reactions and selection, and a base widget for custom message types.
 
 [![pub package](https://img.shields.io/pub/v/v_chat_bubbles.svg)](https://pub.dev/packages/v_chat_bubbles)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -69,26 +69,18 @@ A comprehensive Flutter package for building chat interfaces with multiple messa
 
 ## Installation
 
-Add to your `pubspec.yaml`:
+Version 4.0.0 requires Flutter 3.50.0 or later with Dart 3.14.x or a newer Dart 3 release. Its widgets use `material_ui` and `cupertino_ui`. Build host themes and any shared bubble configuration with the same design libraries.
 
-```yaml
-dependencies:
-  v_chat_bubbles: ^3.0.2
-```
+The published `v_chat_bubbles` 3.0.2 release requires Flutter 3.47.0 and Dart 3.13.0 or later compatible versions. See the [published release README](https://pub.dev/packages/v_chat_bubbles/versions/3.0.2).
 
-Version 3 requires Flutter 3.47.0 or newer and Dart 3.13.0 or newer.
-
-Then run:
-
-```bash
-flutter pub get
-```
+Run the [example app](example/README.md) from this repository. The example uses the local package and resolves its shared dependencies from pub.dev.
 
 ---
 
 ## Quick Start
 
 ```dart
+import 'package:material_ui/material_ui.dart';
 import 'package:v_chat_bubbles/v_chat_bubbles.dart';
 
 class ChatScreen extends StatelessWidget {
